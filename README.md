@@ -210,24 +210,3 @@ We ❤️ open source!
 2. Create branch: `git checkout -b feat/your-feature`
 3. Commit: `git commit -m "feat: add image compression"`
 4. Push & open PR
-
----
-
-## 👨‍💻 Author
-
-**Hem Varia**  
-🚀 Full-Stack Developer | UI/UX Enthusiast | Open Source Lover  
-
-[🌐 Portfolio](#) • [🐙 GitHub](https://github.com/HemVaria) • [💼 LinkedIn](#) • [📸 Instagram](#)
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**.  
-See [`LICENSE`](LICENSE) for more information.
-
----
-
-**Instasphere** — *Where every pixel tells a story.*  
-Made with ☕, 🌙, and a passion for beautiful code.
